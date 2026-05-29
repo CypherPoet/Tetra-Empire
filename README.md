@@ -4,8 +4,8 @@ Static, self-contained legal/privacy pages for the iOS game **Tetra Empire**,
 served via **GitHub Pages**. No build step (`.nojekyll`); each page has inline CSS.
 
 ## Live URLs
-- Landing: `https://cypherpoet.github.io/Tetra-Empire/`
-- Privacy Policy: `https://cypherpoet.github.io/Tetra-Empire/privacy/`
+- Landing: `https://cypherpoet.github.io/Legal-Pages_Tetra-Empire/`
+- Privacy Policy: `https://cypherpoet.github.io/Legal-Pages_Tetra-Empire/privacy/`
 
 ## Structure
 ```
