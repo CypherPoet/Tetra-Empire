@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Tetra Empire — Legal</title>
+  <meta name="description" content="Legal and privacy documents for the iOS game Tetra Empire.">
+  <style>
+    :root { --gold:#d4972f; --gold-deep:#a8761f; --ink:#1c1814; --muted:#6b6258; --bg:#fbf8f2; --card:#fff; --border:#ece4d6; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink);
+      font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      -webkit-font-smoothing:antialiased; display:flex; min-height:100vh; align-items:center; justify-content:center; padding:1.5rem; }
+    main { max-width:32rem; width:100%; text-align:center; }
+    .crown { font-size:2.5rem; filter:drop-shadow(0 2px 8px rgba(212,151,47,.4)); }
+    h1 { font-size:1.7rem; margin:.5rem 0 .25rem; font-weight:800; }
+    h1 span { color:var(--gold); }
+    p.sub { color:var(--muted); margin:0 0 1.5rem; }
+    a.doc { display:flex; align-items:center; gap:.85rem; text-align:left; text-decoration:none; color:inherit;
+      background:var(--card); border:1px solid var(--border); border-radius:14px; padding:1rem 1.15rem; margin:.6rem 0;
+      box-shadow:0 4px 18px rgba(40,30,15,.05); transition:transform .12s ease, border-color .12s ease; }
+    a.doc:hover { transform:translateY(-1px); border-color:var(--gold); }
+    .ico { font-size:1.5rem; }
+    .doc .name { font-weight:700; }
+    .doc .meta { color:var(--muted); font-size:.85rem; }
+    .arrow { margin-left:auto; color:var(--gold); font-weight:700; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#15120e; --ink:#fdf6e9; --muted:#9c9081; --card:#201a13; --border:#352c20; }
+      a.doc { box-shadow:none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="crown">👑</div>
+    <h1>Tetra <span>Empire</span></h1>
+    <p class="sub">Legal &amp; privacy documents</p>
+
+    <a class="doc" href="./privacy/">
+      <span class="ico">🔒</span>
+      <span><span class="name">Privacy Policy</span><br><span class="meta">How the app handles your data</span></span>
+      <span class="arrow">→</span>
+    </a>
+    <a class="doc" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">
+      <span class="ico">📄</span>
+      <span><span class="name">Terms of Use</span><br><span class="meta">Apple's standard license agreement (EULA)</span></span>
+      <span class="arrow">→</span>
+    </a>
+  </main>
+</body>
+</html>
